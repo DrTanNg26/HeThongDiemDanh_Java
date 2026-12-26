@@ -22,3 +22,28 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+<<<<<<< Updated upstream
+=======
+<<<<<<< Updated upstream
+
+# Maven / Gradle / Ant build outputs
+target/
+build/
+dist/
+
+# NetBeans IDE files
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Local database credentials
+db.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
+=======
+/Admin/HeThongDiemDanh/target/
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
