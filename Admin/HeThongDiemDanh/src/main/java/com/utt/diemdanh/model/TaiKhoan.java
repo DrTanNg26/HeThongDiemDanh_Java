@@ -16,6 +16,11 @@ public class TaiKhoan {
     private String vaiTro;
     private String trangThai;
     private String email;
+    private String ngaySinh;
+    private String soCCCD;
+    private String maLop;
+    private String maKhoa;
+    private String hocHamHocVi;
 
     public TaiKhoan() {}
 
@@ -44,4 +49,24 @@ public class TaiKhoan {
     
     public String getEmail() { return email; }
     public void setEmail(String email) { this.email = email; }
+    
+    public String getNgaySinh() { return ngaySinh; }
+    public void setNgaySinh(String ngaySinh) { this.ngaySinh = ngaySinh; }
+    
+    public String getSoCCCD() { return soCCCD; }
+    public void setSoCCCD(String soCCCD) { this.soCCCD = soCCCD; }
+    
+    public String getMaLop() { return maLop; }
+    public void setMaLop(String maLop) { this.maLop = maLop; }
+    
+    public String getMaKhoa() { return maKhoa; }
+    public void setMaKhoa(String maKhoa) { this.maKhoa = maKhoa; }
+    
+    public String getHocHamHocVi() { return hocHamHocVi; }
+    public void setHocHamHocVi(String hocHamHocVi) { this.hocHamHocVi = hocHamHocVi; }
+    
+    @Override
+    public String toString() {
+        return tenDangNhap + " - " + hoTen;
+    }
 }
