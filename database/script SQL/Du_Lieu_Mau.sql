@@ -34,7 +34,7 @@ INSERT INTO TaiKhoan VALUES ('SV004', SHA2('123456', 256), 'SinhVien',  'Hoạt 
 INSERT INTO TaiKhoan VALUES ('SV005', SHA2('123456', 256), 'SinhVien',  'Hoạt động');
 
 -- Admin
-INSERT INTO Admin VALUES ('AD01', 'Nguyễn Quản Trị', 'admin@utt.edu.vn');
+INSERT INTO Admin VALUES ('AD01', 'Admin 1', 'admin@utt.edu.vn');
 INSERT INTO Admin VALUES ('AD02', 'Nguyễn Duy Tân',  'tanadmin@utt.edu.vn');
 
 -- Giảng viên
