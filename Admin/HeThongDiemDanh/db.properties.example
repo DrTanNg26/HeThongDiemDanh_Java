@@ -1,0 +1,5 @@
+# Copy file này thành db.properties (cùng thư mục với pom.xml) rồi điền mật khẩu MySQL của máy bạn.
+# KHÔNG commit file db.properties lên Git.
+db.url=jdbc:mysql://localhost:3306/QlyDiemDanh?useUnicode=true&characterEncoding=UTF-8
+db.user=YOUR_USER_HERE
+db.password=YOUR_PASSWORD_HERE

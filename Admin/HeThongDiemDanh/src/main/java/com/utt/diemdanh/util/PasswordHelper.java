@@ -12,26 +12,24 @@ package com.utt.diemdanh.util;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
+import java.util.HexFormat;
 
 public class PasswordHelper {
     public static String hashSHA256(String input) {
-        if (input == null ) return "";
+        if (input == null ) {
+            throw new IllegalArgumentException("Chuỗi mật khẩu không được null!");
+        }
         try {
             MessageDigest md = MessageDigest.getInstance("SHA-256");
             byte[] bytes = md.digest(input.getBytes(StandardCharsets.UTF_8));
-            StringBuilder sb = new StringBuilder();
-            
-            for (byte b : bytes){
-                sb.append(String.format("%02x", b));
-            }
-            return sb.toString();
+            return HexFormat.of().formatHex(bytes);
         } catch (NoSuchAlgorithmException e) {
-            throw new RuntimeException("Khong ho tro  SHA 256", e);
+            throw new IllegalStateException("Không hỗ trợ SHA-256", e);
         }
     }
     public static boolean kiemTra(String matKhauNhap, String matKhauLuu){
         if (matKhauNhap == null || matKhauLuu == null) return false;
         String hash = hashSHA256(matKhauNhap);
-        return hash.equalsIgnoreCase(matKhauLuu) || matKhauNhap.equals(matKhauLuu);
+        return hash.equalsIgnoreCase(matKhauLuu);
     }
 }
