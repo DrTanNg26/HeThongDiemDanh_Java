@@ -22,16 +22,16 @@ INSERT INTO MonHoc VALUES ('LTPQ', 'Lập trình trực quan', 3);
 INSERT INTO MonHoc VALUES ('CSDL', 'Cơ sở dữ liệu',       3);
 INSERT INTO MonHoc VALUES ('MANG', 'Mạng máy tính',        2);
 
--- Tài khoản (mật khẩu plaintext "123456" để test)
-INSERT INTO TaiKhoan VALUES ('AD01',  '123456', 'Admin',     'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('AD02',  '123456', 'Admin',     'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('GV01',  '123456', 'GiangVien', 'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('GV02',  '123456', 'GiangVien', 'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('SV001', '123456', 'SinhVien',  'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('SV002', '123456', 'SinhVien',  'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('SV003', '123456', 'SinhVien',  'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('SV004', '123456', 'SinhVien',  'Hoạt động');
-INSERT INTO TaiKhoan VALUES ('SV005', '123456', 'SinhVien',  'Hoạt động');
+-- Tài khoản (mật khẩu mẫu đều là "123456", đã băm SHA-256)
+INSERT INTO TaiKhoan VALUES ('AD01',  SHA2('123456', 256), 'Admin',     'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('AD02',  SHA2('123456', 256), 'Admin',     'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('GV01',  SHA2('123456', 256), 'GiangVien', 'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('GV02',  SHA2('123456', 256), 'GiangVien', 'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('SV001', SHA2('123456', 256), 'SinhVien',  'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('SV002', SHA2('123456', 256), 'SinhVien',  'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('SV003', SHA2('123456', 256), 'SinhVien',  'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('SV004', SHA2('123456', 256), 'SinhVien',  'Hoạt động');
+INSERT INTO TaiKhoan VALUES ('SV005', SHA2('123456', 256), 'SinhVien',  'Hoạt động');
 
 -- Admin
 INSERT INTO Admin VALUES ('AD01', 'Nguyễn Quản Trị', 'admin@utt.edu.vn');
